@@ -1,0 +1,16 @@
+{
+  "name": "Andrew's Duck Dash",
+  "install": "python3 --version",
+  "terminals": [
+    {
+      "name": "web-server",
+      "command": "python3 -m http.server 8000 --bind 0.0.0.0"
+    }
+  ],
+  "ports": [
+    {
+      "name": "Duck Dash",
+      "port": 8000
+    }
+  ]
+}
